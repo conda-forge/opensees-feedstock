@@ -6,6 +6,5 @@ github:
   tooling_branch_name: main
 provider:
   linux_aarch64: default
-build_platform:
-  osx_arm64: osx_64
+  osx_arm64: default
 test: native_and_emulated
